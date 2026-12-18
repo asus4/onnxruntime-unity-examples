@@ -2,6 +2,7 @@ using System;
 using System.Linq;
 using Microsoft.ML.OnnxRuntime.Examples;
 using TMPro;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -23,6 +24,7 @@ public sealed class SupertonicTTSSample : MonoBehaviour
         }
     }
 
+    [NoAutoStaticsCleanup]
     static readonly LangPreset[] LangPresets =
     {
         new("en", "English (en)", "This text-to-speech system runs entirely in your app, providing fast and private operation without sending any data to external servers."),

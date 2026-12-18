@@ -1,11 +1,12 @@
 using System.Collections.Generic;
 using System.Linq;
 using TMPro;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 
 namespace Microsoft.ML.OnnxRuntime.Examples
 {
-    public static class RuntimeSystemFontFallback
+    public static partial class RuntimeSystemFontFallback
     {
         readonly struct FontEntry
         {
@@ -35,6 +36,7 @@ namespace Microsoft.ML.OnnxRuntime.Examples
 
         // iOS bundled fonts.
         // https://developer.apple.com/fonts/system-fonts/
+        [NoAutoStaticsCleanup]
         static readonly FontEntry[] IOSFonts =
         {
             new("Helvetica Neue", "Regular"),
@@ -54,6 +56,7 @@ namespace Microsoft.ML.OnnxRuntime.Examples
 
         // macOS bundled fonts.
         // https://developer.apple.com/fonts/system-fonts/
+        [NoAutoStaticsCleanup]
         static readonly FontEntry[] MacOSFonts =
         {
             new("Helvetica Neue", "Regular"),
@@ -73,6 +76,7 @@ namespace Microsoft.ML.OnnxRuntime.Examples
 
         // Android (7.0+) bundled fonts.
         // https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/data/fonts/fonts.xml
+        [NoAutoStaticsCleanup]
         static readonly FontEntry[] AndroidFonts =
         {
             new("Roboto", "Regular"),
@@ -88,6 +92,7 @@ namespace Microsoft.ML.OnnxRuntime.Examples
 
         // Windows bundled fonts.
         // Source: https://learn.microsoft.com/en-us/typography/fonts/windows_11_font_list
+        [NoAutoStaticsCleanup]
         static readonly FontEntry[] WindowsFonts =
         {
             new("Segoe UI", "Regular"),
@@ -106,6 +111,7 @@ namespace Microsoft.ML.OnnxRuntime.Examples
         };
 
         // Linux fonts commonly available via fontconfig (DejaVu / Noto).
+        [NoAutoStaticsCleanup]
         static readonly FontEntry[] LinuxFonts =
         {
             new("DejaVu Sans", "Book"),
@@ -120,6 +126,8 @@ namespace Microsoft.ML.OnnxRuntime.Examples
             new("Noto Sans Devanagari", "Regular"),
         };
 
+        // Reset on entering Play mode, so fallbacks are installed again in each session.
+        [AutoStaticsCleanup]
         static bool installed;
 
         public static void Install()
