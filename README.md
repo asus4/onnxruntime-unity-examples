@@ -26,9 +26,9 @@ Examples of [ONNX Runtime Unity Plugin](https://github.com/asus4/onnxruntime-uni
 
 ## Tested environment
 
-- Unity: 6000.3.11f1 (LTS)
-- ONNX Runtime: 1.29.0
-- macOS, iOS, Android, Windows, Linux.
+- Unity: 6000.7.1f1 (LTS)
+- ONNX Runtime: 1.32.0
+- macOS, iOS, Android. Windows and Linux are not tested with this version yet.
   - Complete List for [:link: Supported Execution Providers](https://github.com/asus4/onnxruntime-unity?tab=readme-ov-file#execution-providers)
 
 ## How to Run
@@ -69,9 +69,9 @@ Check out the [asus4/onnxruntime-unity](https://github.com/asus4/onnxruntime-uni
   ]
   "dependencies": {
     // Core library
-    "com.github.asus4.onnxruntime": "0.4.8",
+    "com.github.asus4.onnxruntime": "0.5.0",
     // (Optional) Utilities for Unity
-    "com.github.asus4.onnxruntime.unity": "0.4.8",
+    "com.github.asus4.onnxruntime.unity": "0.5.0",
     ... other dependencies
   }
 ```

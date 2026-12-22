@@ -14,6 +14,7 @@ using System.Text.RegularExpressions;
 using Microsoft.ML.OnnxRuntime.Tensors;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
+using Unity.Scripting.LifecycleManagement;
 
 namespace Microsoft.ML.OnnxRuntime.Examples.Supertonic
 {
@@ -153,6 +154,7 @@ namespace Microsoft.ML.OnnxRuntime.Examples.Supertonic
 
         // Replace various dashes / quotes / brackets / arrows with ASCII equivalents,
         // and expand known abbreviations.
+        [NoAutoStaticsCleanup]
         private static readonly Dictionary<string, string> SymbolReplacements = new()
         {
             {"–", "-"},      // en dash

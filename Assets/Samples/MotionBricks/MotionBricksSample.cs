@@ -5,6 +5,7 @@ using Microsoft.ML.OnnxRuntime.Examples;
 using Microsoft.ML.OnnxRuntime.Unity;
 using TMPro;
 using Unity.Mathematics;
+using Unity.Scripting.LifecycleManagement;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -37,6 +38,7 @@ public sealed class MotionBricksSample : MonoBehaviour
 
     // Goal poses: the idle pose with bones aimed along directions of the character,
     // where +X is its left, +Y up and +Z its front.
+    [NoAutoStaticsCleanup]
     static readonly (string name, (string bone, float3 direction)[] aims)[] GoalPoses =
     {
         ("Hooray", new[]
