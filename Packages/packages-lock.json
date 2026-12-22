@@ -1,75 +1,68 @@
 {
   "dependencies": {
     "com.github.asus4.onnxruntime": {
-      "version": "0.4.9",
+      "version": "0.5.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
       "url": "https://registry.npmjs.com"
     },
     "com.github.asus4.onnxruntime-extensions": {
-      "version": "0.4.9",
+      "version": "0.5.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.github.asus4.onnxruntime": "0.4.9"
+        "com.github.asus4.onnxruntime": "0.5.0"
       },
       "url": "https://registry.npmjs.com"
     },
     "com.github.asus4.onnxruntime-genai": {
-      "version": "0.4.9",
+      "version": "0.5.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.github.asus4.onnxruntime": "0.4.9"
-      },
-      "url": "https://registry.npmjs.com"
-    },
-    "com.github.asus4.onnxruntime.linux-x64-gpu": {
-      "version": "0.4.9",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {
-        "com.github.asus4.onnxruntime": "0.4.9"
+        "com.github.asus4.onnxruntime": "0.5.0"
       },
       "url": "https://registry.npmjs.com"
     },
     "com.github.asus4.onnxruntime.unity": {
-      "version": "0.4.9",
+      "version": "0.5.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.github.asus4.onnxruntime": "0.4.9"
+        "com.unity.collections": "2.6.2",
+        "com.github.asus4.onnxruntime": "0.5.0"
       },
       "url": "https://registry.npmjs.com"
     },
     "com.github.asus4.onnxruntime.win-x64-gpu": {
-      "version": "0.4.9",
+      "version": "0.5.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.github.asus4.onnxruntime": "0.4.9"
+        "com.github.asus4.onnxruntime": "0.5.0"
       },
       "url": "https://registry.npmjs.com"
     },
     "com.github.asus4.texture-source": {
-      "version": "0.3.7",
+      "version": "0.4.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {
-        "com.unity.modules.video": "1.0.0"
+        "com.unity.modules.video": "1.0.0",
+        "com.unity.modules.imageconversion": "1.0.0"
       },
       "url": "https://registry.npmjs.com"
     },
     "com.unity.burst": {
       "version": "2.0.0",
-      "depth": 1,
+      "depth": 2,
       "source": "builtin",
       "dependencies": {}
     },
     "com.unity.collections": {
       "version": "6.7.0",
-      "depth": 0,
+      "depth": 1,
       "source": "builtin",
       "dependencies": {
         "com.unity.burst": "1.8.25",
@@ -91,7 +84,7 @@
       "dependencies": {}
     },
     "com.unity.ide.visualstudio": {
-      "version": "2.0.30",
+      "version": "2.0.31",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
@@ -204,7 +197,7 @@
     },
     "com.unity.test-framework.performance": {
       "version": "6.7.0",
-      "depth": 1,
+      "depth": 2,
       "source": "builtin",
       "dependencies": {
         "com.unity.test-framework": "1.1.33",
@@ -246,7 +239,7 @@
     },
     "com.unity.modules.imageconversion": {
       "version": "1.0.0",
-      "depth": 2,
+      "depth": 1,
       "source": "builtin",
       "dependencies": {}
     },
